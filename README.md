@@ -2,7 +2,7 @@
   <img src="assets/family-vpn.png" width="108" alt="Family VPN logo">
   <h1>Family VPN</h1>
   <p><strong>Простой VPN для всей семьи</strong></p>
-  <p>Android · Windows · Developed by KRISKARTER</p>
+  <p>Android · Windows · KRISKARTER</p>
   <p><a href="#-скачать">Скачать</a> · <a href="#-как-пользоваться">Как пользоваться</a> · <a href="#-обновления">Обновления</a> · <a href="#-поддержка">Поддержка</a></p>
 </div>
 
@@ -68,7 +68,7 @@ Family VPN is a free family-oriented VPN client for Android and Windows. Downloa
 ---
 
 <div align="center">
-  <strong>Developed by KRISKARTER</strong><br>
+  <strong>KRISKARTER</strong><br>
   © 2026 KRISKARTER · Family VPN<br>
   <sub>Third-party components retain their respective copyrights and licenses.</sub>
 </div>
