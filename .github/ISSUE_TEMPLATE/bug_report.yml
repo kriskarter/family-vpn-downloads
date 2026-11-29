@@ -1,0 +1,36 @@
+name: Проблема / Bug report
+description: Сообщить о проблеме Family VPN без личных данных
+title: "[Bug]: "
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Платформа / Platform
+      options:
+        - Android
+        - Windows
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия / Version
+    validations:
+      required: true
+  - type: dropdown
+    id: transport
+    attributes:
+      label: Транспорт / Transport
+      options:
+        - Auto
+        - AmneziaWG
+        - MASQUE HTTP/3
+        - MASQUE HTTP/2
+        - Неизвестно / Unknown
+  - type: textarea
+    id: problem
+    attributes:
+      label: Что произошло? / What happened?
+      description: Не вставляйте ключи, токены, конфигурации, личные данные или полные приватные журналы.
+    validations:
+      required: true
