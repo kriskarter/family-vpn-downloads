@@ -1,11 +1,11 @@
-name: Проблема / Bug report
-description: Сообщить о проблеме Family VPN без личных данных
-title: "[Bug]: "
+name: Сообщить об ошибке / Report a problem
+description: Расскажите, что не работает в Family VPN.
+title: "[Bug] "
 body:
   - type: dropdown
     id: platform
     attributes:
-      label: Платформа / Platform
+      label: Устройство / Platform
       options:
         - Android
         - Windows
@@ -14,23 +14,23 @@ body:
   - type: input
     id: version
     attributes:
-      label: Версия / Version
+      label: Версия приложения / App version
     validations:
       required: true
   - type: dropdown
     id: transport
     attributes:
-      label: Транспорт / Transport
+      label: Режим подключения / Connection mode
       options:
         - Auto
         - AmneziaWG
         - MASQUE HTTP/3
         - MASQUE HTTP/2
-        - Неизвестно / Unknown
+        - Не знаю / Not sure
   - type: textarea
     id: problem
     attributes:
       label: Что произошло? / What happened?
-      description: Не вставляйте ключи, токены, конфигурации, личные данные или полные приватные журналы.
+      description: Опишите проблему и когда она возникает. Не публикуйте ключи VPN, конфигурации и личные данные.
     validations:
       required: true
